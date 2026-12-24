@@ -261,7 +261,9 @@
 
                 return response.json();
             });
-        var historyRequest = fetch("data/downloads.json", { cache: "no-store" })
+        // Lê o histórico direto do repositório: os commits da tarefa diária não republicam o GitHub Pages,
+        // então a cópia em data/downloads.json do site ficaria parada.
+        var historyRequest = fetch("https://raw.githubusercontent.com/" + config.repo + "/main/docs/data/downloads.json", { cache: "no-store" })
             .then(function (response) {
                 if (!response.ok) {
                     throw new Error("histórico respondeu " + response.status);

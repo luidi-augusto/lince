@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Painel — Lince</title>
+<title>Painel do Lince</title>
+<meta name="claude:search" content="Painel de números do Lince: total de downloads do instalador contados pelo GitHub, downloads dos últimos 7 e 30 dias, gráfico de barras por dia e downloads por versão. Faixa azul com o número grande no topo. Dashboard, estatísticas.">
+<meta name="theme-color" content="#0067c0">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/config.js"></script>
@@ -12,47 +14,51 @@
 </head>
 <body>
 
-<header class="top">
-    <div class="wrap">
+<section class="hero band panel-hero">
+    <header class="top">
         <a class="brand" href="./"><img src="img/lince.png" alt="">Lince</a>
-        <nav class="nav"><a href="./">Voltar ao site</a></nav>
+        <nav class="nav keep"><a href="./">Voltar ao site</a></nav>
+    </header>
+    <div class="inner">
+        <p class="overline">Downloads do instalador, todas as versões</p>
+        <div class="big-number" id="total">…</div>
+        <p class="lead">Contados pelo GitHub a cada download. Atualizado em <span id="updated">…</span>.</p>
+        <div class="tiles">
+            <div class="tile"><div class="label">Últimos 7 dias</div><div class="value" id="week">…</div><div class="note" id="week-note">pelo histórico diário</div></div>
+            <div class="tile"><div class="label">Últimos 30 dias</div><div class="value" id="month">…</div><div class="note" id="month-note">pelo histórico diário</div></div>
+            <div class="tile"><div class="label">Visitas ao site</div><div class="value" id="visits">…</div><div class="note" id="visits-note"></div></div>
+        </div>
     </div>
-</header>
+</section>
 
-<main class="wrap">
-    <div class="panel-head">
-        <h1>Painel</h1>
-        <p class="section-lead" style="margin: 0">Downloads do instalador (contados pelo GitHub) e visitas ao site (GoatCounter). Atualizado em <span id="updated">…</span>.</p>
-    </div>
+<main class="band">
+    <div class="inner">
+        <section class="panel-section">
+            <div class="section-head">
+                <div>
+                    <h2>Downloads por dia</h2>
+                    <p class="hint">Últimos 30 dias. Passe o mouse numa barra para ver o número.</p>
+                </div>
+                <button class="toggle" id="toggle-table" type="button">Ver como tabela</button>
+            </div>
+            <div class="chart" id="chart"></div>
+            <div class="table-wrap" id="daily-table" hidden></div>
+        </section>
 
-    <div class="tiles">
-        <div class="tile"><div class="label">Downloads no total</div><div class="value" id="total">…</div><div class="note">todas as versões</div></div>
-        <div class="tile"><div class="label">Últimos 7 dias</div><div class="value" id="week">…</div><div class="note" id="week-note">pelo histórico diário</div></div>
-        <div class="tile"><div class="label">Últimos 30 dias</div><div class="value" id="month">…</div><div class="note" id="month-note">pelo histórico diário</div></div>
-        <div class="tile"><div class="label">Visitas ao site</div><div class="value" id="visits">…</div><div class="note" id="visits-note"></div></div>
-    </div>
+        <section class="panel-section">
+            <h2>Por versão</h2>
+            <p class="hint">Cada Release publicado no GitHub, com a data e quantas vezes o instalador foi baixado.</p>
+            <div class="versions" id="versions"></div>
+        </section>
 
-    <div class="chart-card">
-        <h2>Downloads por dia</h2>
-        <p class="hint">Últimos 30 dias. Passe o mouse numa barra para ver o número.</p>
-        <div class="chart" id="chart"></div>
-        <button class="toggle" id="toggle-table" type="button">Ver como tabela</button>
-        <div id="daily-table" hidden></div>
-    </div>
-
-    <div class="chart-card">
-        <h2>Por versão</h2>
-        <p class="hint">Cada Release publicado no GitHub, com a data e quantas vezes o instalador foi baixado.</p>
-        <div id="versions"></div>
-    </div>
-
-    <div class="chart-card">
-        <h2>Visitas em detalhe</h2>
-        <p class="hint" id="visits-help"></p>
+        <section class="panel-section">
+            <h2>Visitas em detalhe</h2>
+            <div class="visits-box" id="visits-help"></div>
+        </section>
     </div>
 </main>
 
-<footer><div class="wrap"><span>Os números de download são públicos no GitHub; esta página só os organiza.</span></div></footer>
+<footer class="band"><div class="inner"><span>Os números de download são públicos no GitHub; esta página só os organiza.</span></div></footer>
 
 </body>
 </html>

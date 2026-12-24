@@ -108,6 +108,18 @@
         return 10 * power;
     }
 
+    // destaca a barra sob o mouse (null tira o destaque)
+    function setActive(holder, index) {
+        var bars = holder.querySelectorAll(".bar");
+        for (var position = 0; position < bars.length; position++) {
+            if (bars[position].getAttribute("data-bar") === index) {
+                bars[position].classList.add("active");
+            } else {
+                bars[position].classList.remove("active");
+            }
+        }
+    }
+
     function drawChart(days) {
         var holder = byId("chart");
         var known = days.filter(function (day) {
@@ -137,6 +149,7 @@
             parts.push('<text class="axis-text" x="' + (left - 8) + '" y="' + (tickY + 4) + '" text-anchor="end">' + numberFormat.format(tickValue) + "</text>");
         }
 
+        parts.push('<line class="base-line" x1="' + left + '" x2="' + width + '" y1="' + (top + plotHeight) + '" y2="' + (top + plotHeight) + '"/>');
         for (var index = 0; index < days.length; index++) {
             var day = days[index];
             var x = left + index * slot + (slot - barWidth) / 2;
@@ -145,7 +158,7 @@
                 var y = top + plotHeight - barHeight;
                 var radius = Math.min(4, barWidth / 2, barHeight);
                 // barra com as pontas de cima arredondadas, apoiada na linha de base
-                parts.push('<path class="bar" d="M' + x + "," + (top + plotHeight) + " V" + (y + radius) + " Q" + x + "," + y + " " + (x + radius) + "," + y +
+                parts.push('<path class="bar" data-bar="' + index + '" d="M' + x + "," + (top + plotHeight) + " V" + (y + radius) + " Q" + x + "," + y + " " + (x + radius) + "," + y +
                     " H" + (x + barWidth - radius) + " Q" + (x + barWidth) + "," + y + " " + (x + barWidth) + "," + (y + radius) + " V" + (top + plotHeight) + ' Z"/>');
             }
 
@@ -173,9 +186,11 @@
                 tooltip.style.left = (event.clientX - box.left) + "px";
                 tooltip.style.top = (event.clientY - box.top) + "px";
                 tooltip.style.display = "block";
+                setActive(holder, this.getAttribute("data-index"));
             });
             hits[position].addEventListener("mouseleave", function () {
                 tooltip.style.display = "none";
+                setActive(holder, null);
             });
         }
     }
@@ -201,13 +216,22 @@
             return;
         }
 
-        var rows = ['<table class="data"><thead><tr><th>Versão</th><th>Publicada em</th><th class="number">Downloads</th></tr></thead><tbody>'];
-        for (var index = 0; index < releases.length; index++) {
-            var release = releases[index];
-            rows.push("<tr><td>" + escapeHtml(release.tag_name) + "</td><td>" + dateFormat.format(new Date(release.published_at)) + '</td><td class="number">' + numberFormat.format(installerDownloads(release)) + "</td></tr>");
+        var largest = 1;
+        for (var position = 0; position < releases.length; position++) {
+            largest = Math.max(largest, installerDownloads(releases[position]));
         }
 
-        rows.push("</tbody></table>");
+        var rows = [];
+        for (var index = 0; index < releases.length; index++) {
+            var release = releases[index];
+            var count = installerDownloads(release);
+            var width = (100 * count / largest).toFixed(1);
+            rows.push('<div class="version-row"><div class="name">' + escapeHtml(release.tag_name) +
+                '<span class="date">' + dateFormat.format(new Date(release.published_at)) + "</span></div>" +
+                '<div class="track"><div class="fill" style="width: ' + width + '%"></div></div>' +
+                '<div class="count">' + numberFormat.format(count) + "</div></div>");
+        }
+
         byId("versions").innerHTML = rows.join("");
     }
 

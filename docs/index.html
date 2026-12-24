@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lince — descubra o que está enchendo o seu disco</title>
+<meta name="claude:search" content="Página do Lince, programa grátis para Windows que mostra o que ocupa espaço no disco e ajuda a liberar espaço com segurança. Tem botão de download do instalador, recursos, segurança, privacidade e perguntas frequentes. Faixas azuis largas, uma faixa escura e capturas do programa numa janela do Windows. Site de produto, landing page.">
 <meta name="description" content="Programa grátis para Windows que mostra o que ocupa espaço no disco e ajuda a liberar espaço com segurança. Sem anúncios e sem coletar seus dados.">
 <meta property="og:title" content="Lince — descubra o que está enchendo o seu disco">
 <meta property="og:description" content="Grátis, sem anúncios e sem coletar seus dados. Para Windows 10 e 11.">
 <meta property="og:image" content="img/lince.png">
+<meta name="theme-color" content="#0067c0">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/config.js"></script>
@@ -17,8 +19,8 @@
 </head>
 <body>
 
-<header class="top">
-    <div class="wrap">
+<section class="hero band">
+    <header class="top">
         <a class="brand" href="#"><img src="img/lince.png" alt="">Lince</a>
         <nav class="nav">
             <a href="#recursos" data-i18n="nav.features">Recursos</a>
@@ -26,101 +28,125 @@
             <a href="#perguntas" data-i18n="nav.faq">Perguntas</a>
         </nav>
         <select id="lang" class="lang" aria-label="Idioma / Language"></select>
-    </div>
-</header>
-
-<main>
-    <section class="hero">
-        <div class="wrap">
+    </header>
+    <div class="hero-grid">
+        <div>
             <h1 data-i18n="hero.title">Descubra o que está enchendo o seu disco</h1>
             <p class="lead" data-i18n="hero.lead">O Lince mostra em minutos as pastas e os arquivos que mais ocupam espaço no Windows e ajuda a liberar espaço com segurança.</p>
             <div class="actions">
-                <a class="button primary" data-download href="#">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
-                    <span data-i18n="hero.download">Baixar o Lince</span>
-                </a>
+                <a class="button primary" data-download href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg><span data-i18n="hero.download">Baixar o Lince</span></a>
                 <a class="button ghost" href="#recursos" data-i18n="hero.more">Ver recursos</a>
             </div>
             <p class="meta" data-download-note>Windows 10 e 11</p>
-            <div class="badges">
-                <span class="badge" data-i18n="badge.free">Grátis</span>
-                <span class="badge" data-i18n="badge.noads">Sem anúncios</span>
-                <span class="badge" data-i18n="badge.nodata">Não coleta seus dados</span>
-                <span class="badge" data-i18n="badge.offline">Funciona sem internet</span>
-            </div>
-            <div class="shot"><img src="img/limpeza.webp" width="1216" height="779" alt="Tela de limpeza rápida do Lince"></div>
+            <ul class="badges">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="badge.free">Grátis</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="badge.noads">Sem anúncios</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="badge.nodata">Não coleta seus dados</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="badge.offline">Funciona sem internet</span></li>
+            </ul>
         </div>
-    </section>
+        <div class="window">
+                <div class="bar"><img src="img/lince.png" alt="">Lince<span class="controls"><i class="min"></i><i class="max"></i><i class="close"></i></span></div>
+                <img src="img/limpeza.webp" width="1216" height="779" alt="Tela de limpeza rápida do Lince">
+            </div>
+    </div>
+</section>
 
-    <section id="recursos" class="alt">
-        <div class="wrap">
-            <h2 data-i18n="features.title">Tudo para liberar espaço, sem complicação</h2>
-            <p class="section-lead" data-i18n="features.lead">Sem termos técnicos.</p>
+<main>
+    <section id="recursos" class="band">
+        <div class="inner">
+            <div class="features-head">
+                <h2 data-i18n="features.title">Tudo para liberar espaço, sem complicação</h2>
+                <p class="kicker" data-i18n="features.lead"></p>
+            </div>
             <div class="grid">
-                <div class="card">
-                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div>
-                    <h3 data-i18n="f1.t">Pontos críticos</h3><p data-i18n="f1.d"></p>
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div>
+                    <h3 data-i18n="f1.t">Pontos críticos</h3>
+                    <p data-i18n="f1.d"></p>
                 </div>
-                <div class="card">
-                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></div>
-                    <h3 data-i18n="f2.t">Limpeza rápida</h3><p data-i18n="f2.d"></p>
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></div>
+                    <h3 data-i18n="f2.t">Limpeza rápida</h3>
+                    <p data-i18n="f2.d"></p>
                 </div>
-                <div class="card">
-                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></div>
-                    <h3 data-i18n="f3.t">Arquivos duplicados</h3><p data-i18n="f3.d"></p>
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></div>
+                    <h3 data-i18n="f3.t">Arquivos duplicados</h3>
+                    <p data-i18n="f3.d"></p>
                 </div>
-                <div class="card">
-                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6l2 2h10v10H3z"/><path d="M12 14h6m-2-2l2 2-2 2"/></svg></div>
-                    <h3 data-i18n="f4.t">Mover pastas grandes</h3><p data-i18n="f4.d"></p>
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3z"/><path d="M12 14h6m-2-2l2 2-2 2"/></svg></div>
+                    <h3 data-i18n="f4.t">Mover pastas grandes</h3>
+                    <p data-i18n="f4.d"></p>
                 </div>
-                <div class="card">
-                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div>
-                    <h3 data-i18n="f5.t">Saúde do disco</h3><p data-i18n="f5.d"></p>
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div>
+                    <h3 data-i18n="f5.t">Saúde do disco</h3>
+                    <p data-i18n="f5.d"></p>
                 </div>
-                <div class="card">
-                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-                    <h3 data-i18n="f6.t">Histórico</h3><p data-i18n="f6.d"></p>
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                    <h3 data-i18n="f6.t">Histórico</h3>
+                    <p data-i18n="f6.d"></p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="seguranca">
-        <div class="wrap split">
-            <div>
-                <h2 data-i18n="safety.title">Feito para não apagar o que não deve</h2>
-                <p class="section-lead" data-i18n="safety.lead"></p>
-                <ul class="checks">
-                    <li><div><strong data-i18n="s1.t"></strong><span data-i18n="s1.d"></span></div></li>
-                    <li><div><strong data-i18n="s2.t"></strong><span data-i18n="s2.d"></span></div></li>
-                    <li><div><strong data-i18n="s3.t"></strong><span data-i18n="s3.d"></span></div></li>
-                    <li><div><strong data-i18n="s4.t"></strong><span data-i18n="s4.d"></span></div></li>
-                    <li><div><strong data-i18n="s5.t"></strong><span data-i18n="s5.d"></span></div></li>
-                </ul>
+    <section id="seguranca" class="band safety">
+        <div class="inner">
+            <h2 data-i18n="safety.title">Feito para não apagar o que não deve</h2>
+            <p class="kicker" data-i18n="safety.lead"></p>
+            <ul class="checks">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/><path d="M10 12l2-2 2 2M12 10v6"/></svg><strong data-i18n="s1.t"></strong><span data-i18n="s1.d"></span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><strong data-i18n="s2.t"></strong><span data-i18n="s2.d"></span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/><path d="M3 3l18 18"/></svg><strong data-i18n="s3.t"></strong><span data-i18n="s3.d"></span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="16" rx="2"/><path d="M6 9h2M6 13h2M16 9h2M16 13h2"/></svg><strong data-i18n="s4.t"></strong><span data-i18n="s4.d"></span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><strong data-i18n="s5.t"></strong><span data-i18n="s5.d"></span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="band">
+        <div class="inner split">
+            <div class="window">
+                <div class="bar"><img src="img/lince.png" alt="">Lince<span class="controls"><i class="min"></i><i class="max"></i><i class="close"></i></span></div>
+                <img src="img/saude.webp" width="1216" height="779" loading="lazy" alt="Tela de saúde do disco do Lince">
             </div>
-            <div>
+            <div class="copy">
+                <h2 data-i18n="shot2.title">A saúde do disco num olhar</h2>
+                <p class="kicker" data-i18n="shot2.lead"></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="band privacy">
+        <div class="inner split">
+            <svg class="shield" viewBox="0 0 200 220" aria-hidden="true">
+                <ellipse cx="100" cy="208" rx="62" ry="8" fill="currentColor" opacity="0.12"/>
+                <path d="M100 10l80 28v62c0 52-34 86-80 102-46-16-80-50-80-102V38z" fill="currentColor"/>
+                <path d="M100 10l80 28v62c0 52-34 86-80 102z" fill="#000" opacity="0.14"/>
+                <path d="M100 26l64 22v52c0 42-27 70-64 84-37-14-64-42-64-84V48z" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="3"/>
+                <rect x="72" y="96" width="56" height="46" rx="8" fill="#fff"/>
+                <path d="M82 96V82a18 18 0 0 1 36 0v14" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+                <circle cx="100" cy="114" r="7" fill="var(--fur)"/>
+                <path d="M97 116h6l2 16h-10z" fill="var(--fur)"/>
+            </svg>
+            <div class="privacy-text">
                 <h2 data-i18n="privacy.title">Seus dados ficam no seu computador</h2>
-                <div class="privacy-box">
-                    <p data-i18n="privacy.p1"></p>
-                    <p data-i18n="privacy.p2"></p>
-                    <p><a data-legal="privacidade" href="legal/privacidade.pt.html" data-i18n="privacy.link">Ler a Política de Privacidade</a></p>
-                </div>
+                <p data-i18n="privacy.p1"></p>
+                <p data-i18n="privacy.p2"></p>
+                <a class="link" data-legal="privacidade" href="legal/privacidade.pt.html" data-i18n="privacy.link">Ler a Política de Privacidade</a>
             </div>
         </div>
     </section>
 
-    <section class="alt">
-        <div class="wrap">
-            <h2 data-i18n="shot2.title">A saúde do disco num olhar</h2>
-            <p class="section-lead" data-i18n="shot2.lead"></p>
-            <div class="shot" style="margin-top: 0"><img src="img/saude.webp" width="1216" height="779" loading="lazy" alt="Tela de saúde do disco do Lince"></div>
-        </div>
-    </section>
-
-    <section id="perguntas">
-        <div class="wrap">
-            <h2 data-i18n="faq.title">Perguntas frequentes</h2>
-            <p class="section-lead"></p>
+    <section id="perguntas" class="band">
+        <div class="inner faq-grid">
+            <div>
+                <h2 data-i18n="faq.title">Perguntas frequentes</h2>
+            </div>
             <div class="faq">
                 <details open>
                     <summary data-i18n="q1"></summary>
@@ -136,22 +162,20 @@
         </div>
     </section>
 
-    <section class="alt cta">
-        <div class="wrap">
+    <section class="band cta">
+        <div class="inner">
             <img src="img/lince.png" alt="">
             <h2 data-i18n="cta.title">Pronto para liberar espaço?</h2>
-            <p class="section-lead" style="margin: 0 auto 28px" data-i18n="cta.lead"></p>
-            <a class="button primary" data-download href="#">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
-                <span data-i18n="hero.download">Baixar o Lince</span>
-            </a>
+            <p class="lead" data-i18n="cta.lead"></p>
+            <a class="button primary" data-download href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg><span data-i18n="hero.download">Baixar o Lince</span></a>
+            <p class="meta" data-download-note>Windows 10 e 11</p>
         </div>
     </section>
 </main>
 
-<footer>
-    <div class="wrap">
-        <strong>Lince</strong>
+<footer class="band">
+    <div class="inner">
+        <strong><img src="img/lince.png" alt="">Lince</strong>
         <a data-legal="termos" href="legal/termos.pt.html" data-i18n="footer.terms">Termos de Uso</a>
         <a data-legal="privacidade" href="legal/privacidade.pt.html" data-i18n="footer.privacy">Política de Privacidade</a>
         <span class="spacer" data-i18n="footer.made">Feito no Brasil</span>

@@ -1,0 +1,39 @@
+# Anota todo dia o total de downloads do instalador em docs/data/downloads.json (o painel do site usa).
+# Roda no repositório público (Lince-Versao-Livre), que tem os Releases e o site.
+# Pode ser disparada à mão em Actions > Contar downloads > Run workflow.
+name: Contar downloads
+
+on:
+  schedule:
+    - cron: "20 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contar-downloads
+  cancel-in-progress: false
+
+jobs:
+  contar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Anotar downloads de hoje
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/contar-downloads.py
+
+      - name: Gravar no repositório
+        run: |
+          if git diff --quiet -- docs/data/downloads.json; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/downloads.json
+          git commit -m "Painel: downloads de $(date -u +%F)"
+          git push

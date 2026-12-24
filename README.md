@@ -1,15 +1,15 @@
-<p align="center"><img src="lince.png" width="96" alt="Lince"></p>
+<p align="center"><img src="docs/img/lince.png" width="96" alt="Lince"></p>
 
 <h1 align="center">Lince</h1>
 
 <p align="center"><b>Descubra o que está enchendo o seu disco.</b><br>
 Grátis, sem anúncios e sem coletar seus dados. Para Windows 10 e 11.</p>
 
-<p align="center"><a href="https://github.com/luidi-augusto/Lince-Versao-Livre/releases/latest"><b>⬇ Baixar a versão mais recente</b></a></p>
+<p align="center"><a href="https://github.com/luidi-augusto/Lince-Versao-Livre/releases/latest"><b>⬇ Baixar a versão mais recente</b></a> · <a href="https://luidi-augusto.github.io/Lince-Versao-Livre/">Site</a></p>
 
 ---
 
-![Tela de limpeza rápida do Lince](limpeza.webp)
+![Tela de limpeza rápida do Lince](docs/img/limpeza.webp)
 
 ## O que ele faz
 
@@ -52,4 +52,4 @@ Use a opção **Sugestões**, dentro do Lince.
 
 **Lince** shows which folders and files are filling up your Windows disk and helps you free up space safely. Free, no ads, no data collection. Download the installer from [Releases](https://github.com/luidi-augusto/Lince-Versao-Livre/releases/latest); it is available in Portuguese, English, Spanish and Chinese. If Windows shows "Windows protected your PC", click **More info** and then **Run anyway**.
 
-<sub>Este repositório guarda só os instaladores do Lince. · This repository only hosts the Lince installers.</sub>
+<sub>Este repositório guarda o site e os instaladores do Lince. · This repository hosts the Lince website and installers.</sub>

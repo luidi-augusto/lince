@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad de Lince</title>
+<style>:root { color-scheme: light dark; --text: #1d2430; --muted: #5b6575; --back: #ffffff; --card: #eef5ff; --line: #0067c0; }
+@media (prefers-color-scheme: dark) { :root { --text: #e6e9ef; --muted: #a7b0bf; --back: #1b1e24; --card: #1f2c3d; --line: #4ca0ff; } }
+body { margin: 0; background: var(--back); color: var(--text); font: 16px/1.65 "Segoe UI", "Microsoft YaHei", system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+h1 { font-size: 30px; line-height: 1.25; margin: 0 0 4px; }
+.version { color: var(--muted); margin: 0 0 24px; }
+h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+.summary { background: var(--card); border-left: 4px solid var(--line); border-radius: 6px; padding: 14px 18px; margin: 0 0 8px; }
+ul { padding-left: 24px; } li { margin: 4px 0; }
+a { color: var(--line); overflow-wrap: anywhere; }
+@media print { body { background: #fff; color: #000; } .summary { border: 1px solid #999; } }</style>
+</head>
+<body><main>
+<h1>Política de Privacidad de Lince</h1>
+<p class="version">Versión 1.0, vigente desde el 24 de diciembre de 2026.</p>
+<p class="summary"><strong>Resumen en pocas líneas.</strong> Lince funciona en tu computadora. No recopila nada por sí solo: no tiene cuenta, publicidad, rastreo ni envío automático de datos. Tus archivos y la lista de ellos nunca salen de tu computadora. Los únicos datos que salen son los que escribes y envías por voluntad propia en la pantalla &quot;Sugerencias&quot;. Este resumen no sustituye el texto completo que sigue.</p>
+<h2>1. Sobre esta política</h2>
+<p>Esta Política de Privacidad explica qué datos usa Lince, para qué, dónde se guardan y cuáles son tus derechos. Sigue la Ley General de Protección de Datos Personales de Brasil (Ley n.º 13.709/2018, la &quot;LGPD&quot;).</p>
+<h2>2. Quién es el responsable de los datos</h2>
+<p>El responsable del tratamiento (el &quot;controlador&quot;, en el lenguaje de la LGPD) es el desarrollador del proyecto Lince, persona física. El canal de contacto para cualquier asunto de privacidad es la opción &quot;Sugerencias&quot;, dentro del propio programa (ver la sección 9).</p>
+<h2>3. Datos que se quedan solo en tu computadora</h2>
+<p>Para funcionar, Lince lee tu disco y guarda cierta información en la carpeta %APPDATA%\Lince de tu computadora. Estos datos <strong>nunca se envían</strong> al desarrollador ni a terceros.</p>
+<ul>
+<li><strong>Análisis del disco:</strong> nombres, tamaños y fechas de carpetas y archivos. Se quedan solo en la memoria mientras el programa está abierto, salvo que tú mismo guardes un informe.</li>
+<li><strong>Salud de los discos:</strong> modelo, tipo y estado informados por Windows. También se quedan solo en la memoria.</li>
+<li><strong>Configuración:</strong> idioma, tema, carpeta del registro y otras preferencias (archivo config.json).</li>
+<li><strong>Historial:</strong> lo que borraste, moviste o limpiaste, con ruta, tamaño y fecha (archivo historico.jsonl). Puedes borrar el historial en la pantalla &quot;Historial&quot;.</li>
+<li><strong>Registro de errores (log):</strong> mensajes técnicos que ayudan a encontrar problemas, que pueden contener rutas de archivos (archivo lince.log). Puedes desactivar el registro o elegir otra carpeta en &quot;Configuración&quot;.</li>
+<li><strong>Sugerencias pendientes:</strong> si no hay internet al enviar una sugerencia, se guarda para enviarla más tarde (archivo sugestoes-pendentes.jsonl).</li>
+</ul>
+<p>Al desinstalar Lince, el desinstalador pregunta si quieres borrar estos datos. También puedes borrar la carpeta %APPDATA%\Lince cuando quieras.</p>
+<h2>4. Datos enviados por la pantalla &quot;Sugerencias&quot;</h2>
+<p>Lince solo envía datos por internet cuando <strong>tú</strong> abres la pantalla &quot;Sugerencias&quot;, escribes un mensaje y haces clic en &quot;Enviar&quot;. En ese caso se envían:</p>
+<ul>
+<li><strong>el tipo, el título y el texto</strong> que escribiste;</li>
+<li><strong>un contacto</strong>, como un correo electrónico, <strong>solo si rellenas</strong> ese campo (es opcional);</li>
+<li><strong>información técnica</strong>, solo si marcas esa opción: versión de Lince, versión de Windows, idioma del programa y si se estaba ejecutando como administrador.</li>
+</ul>
+<p><strong>No se envían:</strong> tus archivos, nombres de archivos, el contenido del disco, el historial, el registro, el nombre de la computadora, el nombre de usuario ni ningún identificador del equipo.</p>
+<p>No escribas en la sugerencia datos que no quieras compartir, como contraseñas, documentos o información de salud.</p>
+<h2>5. Para qué se usan los datos y con qué base legal</h2>
+<p>Los datos de las sugerencias se usan solo para:</p>
+<ul>
+<li>leer y responder tu mensaje, cuando dejas un contacto;</li>
+<li>corregir errores y mejorar Lince.</li>
+</ul>
+<p>La base legal es tu <strong>consentimiento</strong> (art. 7, inciso I, de la LGPD), dado cuando escribes y envías la sugerencia. Puedes retirar este consentimiento en cualquier momento solicitando la eliminación (sección 8). Los datos no se usan para publicidad, no se venden y no se usan para crear perfiles.</p>
+<h2>6. Con quién se comparten los datos</h2>
+<p>Las sugerencias se reciben a través de <strong>Google Forms</strong>, un servicio de Google LLC, que actúa como encargado y guarda las respuestas en sus servidores, que pueden estar fuera de Brasil. Esta transferencia internacional se basa en tu consentimiento y en las garantías ofrecidas por Google (art. 33 de la LGPD). Al recibir el mensaje, Google también puede registrar datos técnicos de la conexión, como la dirección IP, según su propia política de privacidad: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>Fuera de esto, los datos no se comparten con nadie, salvo cuando lo exija la ley o una orden judicial.</p>
+<h2>7. Durante cuánto tiempo se guardan los datos</h2>
+<p>Las sugerencias se guardan mientras sean útiles para responder y corregir lo informado, y durante un máximo de 2 (dos) años. Después se borran. Si solicitas la eliminación antes, se hace en cuanto se confirma la solicitud.</p>
+<h2>8. Tus derechos</h2>
+<p>Según la LGPD (art. 18), puedes solicitar en cualquier momento:</p>
+<ul>
+<li>la confirmación de que existen datos tuyos;</li>
+<li>el acceso a los datos;</li>
+<li>la corrección de datos incompletos, inexactos o desactualizados;</li>
+<li>la anonimización, el bloqueo o la eliminación de datos innecesarios o tratados en contra de la ley;</li>
+<li>la eliminación de los datos tratados con tu consentimiento;</li>
+<li>la información sobre con quién se compartieron los datos;</li>
+<li>la información sobre la posibilidad de no dar tu consentimiento y sus consecuencias (en el caso de Lince, simplemente no enviar sugerencias);</li>
+<li>la revocación del consentimiento.</li>
+</ul>
+<p>También tienes derecho a presentar una reclamación ante la Autoridad Nacional de Protección de Datos de Brasil (ANPD): <a href="https://www.gov.br/anpd">https://www.gov.br/anpd</a></p>
+<h2>9. Cómo ejercer tus derechos</h2>
+<p>Abre Lince, haz clic en &quot;Sugerencias&quot;, escribe &quot;Privacidad&quot; en el título y explica tu solicitud. Para que podamos encontrar tu mensaje y responder, indica un contacto y, si es posible, la fecha y el título de la sugerencia que enviaste. La solicitud se responderá en un plazo máximo de 15 (quince) días.</p>
+<h2>10. Seguridad</h2>
+<p>Las sugerencias se envían por una conexión cifrada (HTTPS). Las respuestas se guardan en una cuenta protegida, a la que solo accede el desarrollador. Los datos locales se quedan en tu carpeta de usuario de Windows, protegidos por los permisos del propio sistema.</p>
+<h2>11. Niños y adolescentes</h2>
+<p>Lince es un programa de uso general y no está dirigido a niños. No pide la edad ni datos de identificación. Si tienes menos de 18 años, usa la pantalla &quot;Sugerencias&quot; con el conocimiento de tu padre, madre o tutor, sobre todo antes de indicar un contacto.</p>
+<h2>12. Cookies y rastreadores</h2>
+<p>El programa Lince no usa cookies, rastreadores, herramientas de análisis de uso ni publicidad.</p>
+<p>El sitio de Lince, desde donde descargas el programa, funciona así:</p>
+<ul>
+<li><strong>Conteo de visitas:</strong> lo hace GoatCounter, que no usa cookies y no guarda la dirección IP. Solo registra la página visitada, el sitio desde el que llegaste, el navegador, el sistema, el tamaño de la pantalla y el país, sin identificar quién visitó. Su política: <a href="https://www.goatcounter.com/help/privacy">https://www.goatcounter.com/help/privacy</a></li>
+<li><strong>Alojamiento y descarga:</strong> el sitio y el instalador están en GitHub, que cuenta cuántas veces se descargó el archivo, sin informar al desarrollador quién lo descargó. GitHub puede registrar la dirección IP de los visitantes por seguridad, según su propia política: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a></li>
+<li>El sitio no usa cookies ni publicidad.</li>
+</ul>
+<h2>13. Cambios en esta política</h2>
+<p>Esta política puede actualizarse. Cuando eso ocurra, la nueva versión se mostrará en la instalación o actualización del programa y deberá aceptarse de nuevo. La versión y la fecha al inicio indican qué texto está vigente.</p>
+</main></body>
+</html>

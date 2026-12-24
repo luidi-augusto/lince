@@ -5,5 +5,7 @@ window.LINCE = {
     repo: "luidi-augusto/lince",
     // Código do GoatCounter (contagem de visitas sem cookies). Ex.: "lince" para https://lince.goatcounter.com
     // Vazio = não conta visitas.
-    goatcounter: ""
+    goatcounter: "",
+    // E-mail de contato mostrado no rodapé. Vazio = a coluna "Contato" fica escondida.
+    contact: ""
 };

@@ -37,7 +37,6 @@
                 <a class="button primary" data-download href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg><span data-i18n="hero.download">Baixar o Lince</span></a>
                 <a class="button ghost" href="#recursos" data-i18n="hero.more">Ver recursos</a>
             </div>
-            <p class="meta" data-download-note>Windows 10 e 11</p>
             <ul class="badges">
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="badge.free">Grátis</span></li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="badge.noads">Sem anúncios</span></li>
@@ -97,7 +96,6 @@
     <section id="seguranca" class="band safety">
         <div class="inner">
             <h2 data-i18n="safety.title">Feito para não apagar o que não deve</h2>
-            <p class="kicker" data-i18n="safety.lead"></p>
             <ul class="checks">
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/><path d="M10 12l2-2 2 2M12 10v6"/></svg><strong data-i18n="s1.t"></strong><span data-i18n="s1.d"></span></li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><strong data-i18n="s2.t"></strong><span data-i18n="s2.d"></span></li>
@@ -168,17 +166,39 @@
             <h2 data-i18n="cta.title">Pronto para liberar espaço?</h2>
             <p class="lead" data-i18n="cta.lead"></p>
             <a class="button primary" data-download href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg><span data-i18n="hero.download">Baixar o Lince</span></a>
-            <p class="meta" data-download-note>Windows 10 e 11</p>
         </div>
     </section>
 </main>
 
 <footer class="band">
     <div class="inner">
-        <strong><img src="img/lince.png" alt="">Lince</strong>
-        <a data-legal="termos" href="legal/termos.pt.html" data-i18n="footer.terms">Termos de Uso</a>
-        <a data-legal="privacidade" href="legal/privacidade.pt.html" data-i18n="footer.privacy">Política de Privacidade</a>
-        <span class="spacer" data-i18n="footer.made">Feito no Brasil</span>
+        <div class="foot-grid">
+            <div class="foot-brand">
+                <strong><img src="img/lince.png" alt="">Lince</strong>
+                <p data-i18n="footer.tagline"></p>
+            </div>
+            <nav aria-labelledby="foot-product">
+                <h3 id="foot-product" data-i18n="footer.product">Produto</h3>
+                <a href="#recursos" data-i18n="nav.features">Recursos</a>
+                <a href="#seguranca" data-i18n="nav.safety">Segurança</a>
+                <a href="#perguntas" data-i18n="nav.faq">Perguntas</a>
+                <a data-download href="#"><span data-i18n="hero.download">Baixar o Lince</span></a>
+                <a data-releases href="#" data-i18n="footer.versions">Todas as versões</a>
+            </nav>
+            <nav aria-labelledby="foot-legal">
+                <h3 id="foot-legal" data-i18n="footer.legal">Legal</h3>
+                <a data-legal="termos" href="legal/termos.pt.html" data-i18n="footer.terms">Termos de Uso</a>
+                <a data-legal="privacidade" href="legal/privacidade.pt.html" data-i18n="footer.privacy">Política de Privacidade</a>
+            </nav>
+            <nav aria-labelledby="foot-contact" data-contact hidden>
+                <h3 id="foot-contact" data-i18n="footer.contact">Contato</h3>
+                <a data-contact-mail href="#"></a>
+            </nav>
+        </div>
+        <div class="foot-bottom">
+            <span>© <span data-year>2026</span> Lince</span>
+            <span data-i18n="footer.made">Feito no Brasil</span>
+        </div>
     </div>
 </footer>
 

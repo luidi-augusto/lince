@@ -6,7 +6,6 @@
             "hero.title": "Descubra o que está enchendo o seu disco",
             "hero.lead": "O Lince mostra em minutos as pastas e os arquivos que mais ocupam espaço no Windows e ajuda a liberar espaço com segurança. Grátis, sem anúncios e sem coletar seus dados.",
             "hero.download": "Baixar o Lince", "hero.more": "Ver recursos",
-            "hero.meta": "Windows 10 e 11 · Português, English, Español, 中文",
             "badge.free": "Grátis", "badge.noads": "Sem anúncios", "badge.nodata": "Não coleta seus dados", "badge.offline": "Funciona sem internet",
             "features.title": "Tudo para liberar espaço, sem complicação",
             "features.lead": "Sem termos técnicos: o Lince explica o que é cada coisa e o que dá para fazer.",
@@ -38,6 +37,7 @@
             "q5": "Como atualizar?", "a5": "Baixe a versão nova e rode o instalador: ele percebe que o Lince já está instalado e atualiza na mesma pasta, mantendo suas configurações.",
             "q6": "Como desinstalar?", "a6": "Pelo Windows: Configurações > Aplicativos > Lince > Desinstalar. O desinstalador pergunta se você quer apagar também as configurações e o histórico.",
             "cta.title": "Pronto para liberar espaço?", "cta.lead": "Baixe, instale e veja em minutos o que está enchendo o seu disco.",
+            "footer.tagline": "Programa grátis para Windows que mostra o que está enchendo o seu disco e ajuda a liberar espaço com segurança.", "footer.product": "Produto", "footer.versions": "Todas as versões", "footer.legal": "Legal", "footer.contact": "Contato",
             "footer.terms": "Termos de Uso", "footer.privacy": "Política de Privacidade", "footer.made": "Feito no Brasil",
             "download.version": "Baixar o Lince {0}", "download.size": "{0} MB",
             "download.soon": "Em breve", "download.soonNote": "A primeira versão ainda vai ser publicada."
@@ -79,6 +79,7 @@
             "q5": "How do I update?", "a5": "Download the new version and run the installer: it notices that Lince is already installed and updates it in the same folder, keeping your settings.",
             "q6": "How do I uninstall?", "a6": "Through Windows: Settings > Apps > Lince > Uninstall. The uninstaller asks whether you also want to delete your settings and history.",
             "cta.title": "Ready to free up space?", "cta.lead": "Download, install and see in minutes what is filling up your disk.",
+            "footer.tagline": "Free Windows program that shows what is filling up your disk and helps you free up space safely.", "footer.product": "Product", "footer.versions": "All versions", "footer.legal": "Legal", "footer.contact": "Contact",
             "footer.terms": "Terms of Use", "footer.privacy": "Privacy Policy", "footer.made": "Made in Brazil",
             "download.version": "Download Lince {0}", "download.size": "{0} MB",
             "download.soon": "Coming soon", "download.soonNote": "The first version has not been published yet."
@@ -120,6 +121,7 @@
             "q5": "¿Cómo actualizar?", "a5": "Descarga la versión nueva y ejecuta el instalador: detecta que Lince ya está instalado y lo actualiza en la misma carpeta, conservando tu configuración.",
             "q6": "¿Cómo desinstalar?", "a6": "Desde Windows: Configuración > Aplicaciones > Lince > Desinstalar. El desinstalador pregunta si también quieres borrar la configuración y el historial.",
             "cta.title": "¿Listo para liberar espacio?", "cta.lead": "Descarga, instala y descubre en minutos qué está llenando tu disco.",
+            "footer.tagline": "Programa gratuito para Windows que muestra qué está llenando tu disco y ayuda a liberar espacio de forma segura.", "footer.product": "Producto", "footer.versions": "Todas las versiones", "footer.legal": "Legal", "footer.contact": "Contacto",
             "footer.terms": "Términos de Uso", "footer.privacy": "Política de Privacidad", "footer.made": "Hecho en Brasil",
             "download.version": "Descargar Lince {0}", "download.size": "{0} MB",
             "download.soon": "Próximamente", "download.soonNote": "La primera versión todavía no se ha publicado."
@@ -161,6 +163,7 @@
             "q5": "如何更新？", "a5": "下载新版本并运行安装程序：它会发现 Lince 已经安装，并在同一文件夹中更新，同时保留你的设置。",
             "q6": "如何卸载？", "a6": "通过 Windows：设置 > 应用 > Lince > 卸载。卸载程序会询问你是否同时删除设置和历史记录。",
             "cta.title": "准备好释放空间了吗？", "cta.lead": "下载、安装，几分钟内就能看到是什么占满了你的磁盘。",
+            "footer.tagline": "免费的 Windows 程序，显示是什么占满了你的磁盘，并帮助你安全地释放空间。", "footer.product": "产品", "footer.versions": "所有版本", "footer.legal": "法律信息", "footer.contact": "联系方式",
             "footer.terms": "使用条款", "footer.privacy": "隐私政策", "footer.made": "巴西制作",
             "download.version": "下载 Lince {0}", "download.size": "{0} MB",
             "download.soon": "即将推出", "download.soonNote": "第一个版本尚未发布。"

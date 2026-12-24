@@ -99,8 +99,38 @@
             });
     }
 
+    // Rodapé: ano, link de todas as versões e e-mail de contato (se configurado)
+    function setupFooter() {
+        var years = document.querySelectorAll("[data-year]");
+        for (var index = 0; index < years.length; index++) {
+            years[index].textContent = String(new Date().getFullYear());
+        }
+
+        var releases = document.querySelectorAll("[data-releases]");
+        for (var position = 0; position < releases.length; position++) {
+            releases[position].href = "https://github.com/" + config.repo + "/releases";
+        }
+
+        var mail = config.contact;
+        if (!mail) {
+            return;
+        }
+
+        var blocks = document.querySelectorAll("[data-contact]");
+        for (var block = 0; block < blocks.length; block++) {
+            blocks[block].hidden = false;
+        }
+
+        var links = document.querySelectorAll("[data-contact-mail]");
+        for (var link = 0; link < links.length; link++) {
+            links[link].href = "mailto:" + mail;
+            links[link].textContent = mail;
+        }
+    }
+
     document.addEventListener("lince-lang", render);
     document.addEventListener("DOMContentLoaded", function () {
+        setupFooter();
         render();
         load();
         var buttons = document.querySelectorAll("[data-download]");

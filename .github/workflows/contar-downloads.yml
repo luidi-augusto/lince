@@ -1,5 +1,5 @@
 # Anota todo dia o total de downloads do instalador em docs/data/downloads.json (o painel do site usa).
-# Roda no repositório público (Lince-Versao-Livre), que tem os Releases e o site.
+# Roda no repositório público (lince), que tem os Releases e o site.
 # Pode ser disparada à mão em Actions > Contar downloads > Run workflow.
 name: Contar downloads
 

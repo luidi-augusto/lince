@@ -5,7 +5,7 @@
 <p align="center"><b>Descubra o que está enchendo o seu disco.</b><br>
 Grátis, sem anúncios e sem coletar seus dados. Para Windows 10 e 11.</p>
 
-<p align="center"><a href="https://github.com/luidi-augusto/Lince-Versao-Livre/releases/latest"><b>⬇ Baixar a versão mais recente</b></a> · <a href="https://luidi-augusto.github.io/Lince-Versao-Livre/">Site</a></p>
+<p align="center"><a href="https://github.com/luidi-augusto/lince/releases/latest"><b>⬇ Baixar a versão mais recente</b></a> · <a href="https://luidi-augusto.github.io/lince/">Site</a></p>
 
 ---
 
@@ -30,7 +30,7 @@ Grátis, sem anúncios e sem coletar seus dados. Para Windows 10 e 11.</p>
 
 ## Como instalar
 
-1. Baixe o `Lince-Setup-<versão>.exe` em [Releases](https://github.com/luidi-augusto/Lince-Versao-Livre/releases/latest).
+1. Baixe o `Lince-Setup-<versão>.exe` em [Releases](https://github.com/luidi-augusto/lince/releases/latest).
 2. Rode o instalador. Ele está em português, inglês, espanhol e chinês, e pede para você aceitar os Termos de Uso e a Política de Privacidade.
 3. Se aparecer **"O Windows protegeu o computador"**: clique em **Mais informações** e depois em **Executar assim mesmo**. Esse aviso aparece em todo programa novo que ainda não tem assinatura digital paga.
 
@@ -50,6 +50,6 @@ Use a opção **Sugestões**, dentro do Lince.
 
 ### English
 
-**Lince** shows which folders and files are filling up your Windows disk and helps you free up space safely. Free, no ads, no data collection. Download the installer from [Releases](https://github.com/luidi-augusto/Lince-Versao-Livre/releases/latest); it is available in Portuguese, English, Spanish and Chinese. If Windows shows "Windows protected your PC", click **More info** and then **Run anyway**.
+**Lince** shows which folders and files are filling up your Windows disk and helps you free up space safely. Free, no ads, no data collection. Download the installer from [Releases](https://github.com/luidi-augusto/lince/releases/latest); it is available in Portuguese, English, Spanish and Chinese. If Windows shows "Windows protected your PC", click **More info** and then **Run anyway**.
 
 <sub>Este repositório guarda o site e os instaladores do Lince. · This repository hosts the Lince website and installers.</sub>
